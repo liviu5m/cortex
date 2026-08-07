@@ -4,8 +4,10 @@
 
 const int PAGE_SIZE = 4096;
 using page_id_t = uint32_t;
+using frame_id_t = uint32_t;
 using slot_id_t = uint16_t;
-
+const page_id_t INVALID_PAGE_ID = -1;
+const frame_id_t INVALID_FRAME_ID = -1;
 struct PageHeader {
   page_id_t pageId;
   uint8_t page_type;
@@ -28,4 +30,5 @@ struct Header {
   uint16_t slot_count;
   uint16_t free_space;
 };
+
 #endif

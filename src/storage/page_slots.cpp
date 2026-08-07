@@ -1,6 +1,7 @@
 #include "page_slots.hpp"
 #include "../data.hpp"
 #include <cstring>
+
 void initPageSlots(char *page, uint32_t page_id) {
   Header *header = (Header *)page;
   header->page_id = page_id;
