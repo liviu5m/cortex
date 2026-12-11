@@ -1,3 +1,4 @@
+#include <string_view>
 #include "cortex/version.hpp"
 
 namespace cortex {
