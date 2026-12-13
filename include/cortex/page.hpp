@@ -21,4 +21,5 @@ inline constexpr std::size_t kHdrOffsetMagic    = 0;
 inline constexpr std::size_t kHdrOffsetVersion  = 8;   
 inline constexpr std::size_t kHdrOffsetPageSize = 10;  
 inline constexpr std::size_t kHdrOffsetReserved = 12;
+inline constexpr std::size_t kSlotIdBytes = 4;
 }

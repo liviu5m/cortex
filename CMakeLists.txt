@@ -32,7 +32,7 @@ add_library(cortex_core STATIC
   src/page.cpp
   src/crc32c.cpp
   src/disk_manager.cpp
-  # src/slotted_page.cpp
+  src/slotted_page.cpp
 )
 
 
@@ -63,6 +63,7 @@ FetchContent_MakeAvailable(googletest)
 add_executable(cortex_tests
   tests/smoke_test.cpp
   tests/storage_test.cpp
+  tests/slotted_page_test.cpp
 )
 target_link_libraries(cortex_tests PRIVATE
   cortex_core
