@@ -10,11 +10,12 @@ namespace cortex {
 class DiskManager {
   public:
     explicit DiskManager(const std::filesystem::path& path);
-    ~DiskManager();
+    virtual ~DiskManager();
 
-    cortex::page_id_t allocate_page();
-    void read_page(cortex::page_id_t, cortex::Page& out);
-    void write_page(cortex::page_id_t, const cortex::Page&);
+    // Virtual so tests can subclass and count calls.
+    virtual cortex::page_id_t allocate_page();
+    virtual void read_page(cortex::page_id_t, cortex::Page& out);
+    virtual void write_page(cortex::page_id_t, const cortex::Page&);
     std::uint32_t num_pages() const noexcept;
     void flush();
   private:

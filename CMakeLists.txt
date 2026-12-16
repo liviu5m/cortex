@@ -33,6 +33,8 @@ add_library(cortex_core STATIC
   src/crc32c.cpp
   src/disk_manager.cpp
   src/slotted_page.cpp
+  src/lru_replacer.cpp
+  src/buffer_pool_manager.cpp
 )
 
 
@@ -64,6 +66,8 @@ add_executable(cortex_tests
   tests/smoke_test.cpp
   tests/storage_test.cpp
   tests/slotted_page_test.cpp
+  tests/lru_replacer_test.cpp
+  tests/buffer_pool_test.cpp
 )
 target_link_libraries(cortex_tests PRIVATE
   cortex_core
